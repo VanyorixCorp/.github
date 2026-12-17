@@ -9,12 +9,10 @@
   </p>
 </div>
 
-
 ---
 
 ## One Vision. Multiple Frontiers.
-
-**Vanyorix Corp** is a multidisciplinary technology and research corporation dedicated to advancing artificial intelligence, robotics, autonomous systems, intelligent devices, electronics, and quantitative financial technologies through scientific discovery and applied engineering.
+<img width="1493" height="128" alt="about" src="https://github.com/user-attachments/assets/b33ddf39-e350-43d4-9414-9fd29b8b7333" />
 
 <img width="1344" height="756" alt="divisions-grid" src="https://github.com/user-attachments/assets/498664b7-5c97-47a0-be70-d83def10ccc8" />
 <img width="1344" height="756" alt="vanyorix-intelligence" src="https://github.com/user-attachments/assets/b17a69e8-9fb1-4e4d-a8a1-ed6e6ee7889f" />
