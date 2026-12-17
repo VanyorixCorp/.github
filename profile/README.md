@@ -1,7 +1,6 @@
 <div align="center">
   <img src="https://vanyorixcorp.pages.dev/assets/corporate-concept.webp" alt="Vanyorix Corp Banner" width="100%" />
-  <h1>VANYORIX CORP</h1>
-  <p><strong>Beyond Autonomous — Advancing Intelligence, Autonomy & Applied Engineering</strong></p>
+  <p></p>
 
   <p>
     <a href="https://pages.dev"><strong>🌐 Official Website</strong></a>
